@@ -130,6 +130,7 @@ LIMIT 10;
 ```
 
 Resultado:
+![WhatsApp Image 2025-05-03 at 15 35 57_d206cff3](https://github.com/user-attachments/assets/77c332f1-34f8-4241-acd6-8b9b925e2675)
 
 
 **Consulta 2: Ventas diarias**
@@ -144,6 +145,7 @@ LIMIT 10;
 ```
 
 Resultado:
+![WhatsApp Image 2025-05-03 at 15 35 00_0f13a73c](https://github.com/user-attachments/assets/cc512c42-c914-4229-a14e-a2aab3f99345)
 
 
 **Consulta 3: Verificación del cálculo de TotalPrice**
@@ -155,6 +157,7 @@ LIMIT 10;
 ```
 
 Resultado:
+![WhatsApp Image 2025-05-03 at 17 18 02_a84b8a98](https://github.com/user-attachments/assets/745f704a-932f-46c9-8525-1f026e84a784)
 
 
 ## Preguntas y respuestas
